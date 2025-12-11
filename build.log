@@ -1,0 +1,278 @@
+warning: BS2X_USER_PRODUCT_ID (defined at drivers/chips/bs2x/Kconfig:24) has leading or trailing whitespace in its prompt
+
+
+warning: SYSTICK_WITH_TWO_DATA_REGS (defined at drivers/drivers/hal/systick/Kconfig:6) has leading or trailing whitespace in its prompt
+
+
+warning: TCXO_WITH_TWO_DATA_REGS (defined at drivers/drivers/hal/tcxo/Kconfig:6) has leading or trailing whitespace in its prompt
+
+
+warning: default on the choice symbol SAMPLE_SUPPORT_SLE_UART_DMA_MASTER_A (defined at application/samples/products/sle_uart_dma_lli/Kconfig:8) will have no effect, as defaults do not affect choice symbols
+warning: default on the choice symbol SAMPLE_SUPPORT_SLE_UART_DMA_MASTER_B (defined at application/samples/products/sle_uart_dma_lli/Kconfig:16) will have no effect, as defaults do not affect choice symbols
+warning: default on the choice symbol SAMPLE_SUPPORT_SLE_UART_DMA_SLAVE_C (defined at application/samples/products/sle_uart_dma_lli/Kconfig:24) will have no effect, as defaults do not affect choice symbols
+warning: default on the choice symbol SAMPLE_SUPPORT_SLE_UART_DMA_SLAVE_D (defined at application/samples/products/sle_uart_dma_lli/Kconfig:32) will have no effect, as defaults do not affect choice symbols
+
+
+warning: default on the choice symbol DRIVERS_USB_HID_OUTPUT_REPORT_EVENT (defined at drivers/drivers/driver/usb_unified/Kconfig:545) will have no effect, as defaults do not affect choice symbols
+warning: default on the choice symbol DRIVERS_USB_HID_OUTPUT_REPORT_CALLBACK (defined at drivers/drivers/driver/usb_unified/Kconfig:550) will have no effect, as defaults do not affect choice symbols
+warning: default on the choice symbol SUPPORT_SLE_PERIPHERAL (defined at application/samples/products/sle_uart/Kconfig:55, protocol/Kconfig:8) will have no effect, as defaults do not affect choice symbols
+warning: default on the choice symbol SUPPORT_SLE_CENTRAL (defined at application/samples/products/sle_uart/Kconfig:60, protocol/Kconfig:10) will have no effect, as defaults do not affect choice symbols
+
+
+warning: BS2X_USER_PRODUCT_ID (defined at drivers/chips/bs2x/Kconfig:24) has leading or trailing whitespace in its prompt
+
+
+warning: SYSTICK_WITH_TWO_DATA_REGS (defined at drivers/drivers/hal/systick/Kconfig:6) has leading or trailing whitespace in its prompt
+
+
+warning: TCXO_WITH_TWO_DATA_REGS (defined at drivers/drivers/hal/tcxo/Kconfig:6) has leading or trailing whitespace in its prompt
+
+
+warning: default on the choice symbol SAMPLE_SUPPORT_SLE_UART_DMA_MASTER_A (defined at application/samples/products/sle_uart_dma_lli/Kconfig:8) will have no effect, as defaults do not affect choice symbols
+warning: default on the choice symbol SAMPLE_SUPPORT_SLE_UART_DMA_MASTER_B (defined at application/samples/products/sle_uart_dma_lli/Kconfig:16) will have no effect, as defaults do not affect choice symbols
+
+
+warning: default on the choice symbol SAMPLE_SUPPORT_SLE_UART_DMA_SLAVE_C (defined at application/samples/products/sle_uart_dma_lli/Kconfig:24) will have no effect, as defaults do not affect choice symbols
+warning: default on the choice symbol SAMPLE_SUPPORT_SLE_UART_DMA_SLAVE_D (defined at application/samples/products/sle_uart_dma_lli/Kconfig:32) will have no effect, as defaults do not affect choice symbols
+warning: default on the choice symbol DRIVERS_USB_HID_OUTPUT_REPORT_EVENT (defined at drivers/drivers/driver/usb_unified/Kconfig:545) will have no effect, as defaults do not affect choice symbols
+warning: default on the choice symbol DRIVERS_USB_HID_OUTPUT_REPORT_CALLBACK (defined at drivers/drivers/driver/usb_unified/Kconfig:550) will have no effect, as defaults do not affect choice symbols
+warning: default on the choice symbol SUPPORT_SLE_PERIPHERAL (defined at application/samples/products/sle_uart/Kconfig:55, protocol/Kconfig:8) will have no effect, as defaults do not affect choice symbols
+warning: default on the choice symbol SUPPORT_SLE_CENTRAL (defined at application/samples/products/sle_uart/Kconfig:60, protocol/Kconfig:10) will have no effect, as defaults do not affect choice symbols
+
+
+standard_bs21e_1100e
+
+
+[1/16] post_build:gen rom and ram bin file
+
+
+[2/16] cmd.exe /C "cd /D E:\bearpi-pico_h2821e-master\output\bs21e\acore\standard-bs21e-1100e && E:\bearpi-pico_h2821e-master\tools\bin\compiler\riscv\cc_riscv32_musl_b010\cc_riscv32_musl_fp_win\bin\riscv32-linux-musl-nm.exe -S -n --format=sysv application.elf > application.nm"
+
+
+[3/16] cmd.exe /C "cd /D E:\bearpi-pico_h2821e-master\output\bs21e\acore\standard-bs21e-1100e && E:\bearpi-pico_h2821e-master\tools\bin\compiler\riscv\cc_riscv32_musl_b010\cc_riscv32_musl_fp_win\bin\riscv32-linux-musl-objcopy.exe -O ihex application.elf application_std.hex"
+
+
+[4/16] cmd.exe /C "cd /D E:\bearpi-pico_h2821e-master\output\bs21e\acore\standard-bs21e-1100e && C:\Users\Administrator\AppData\Local\Programs\Python\Python311\python.exe E:/bearpi-pico_h2821e-master/build/script/utils/create_hex.py application.bin application.hex"
+
+
+[5/16] cmd.exe /C "cd /D E:\bearpi-pico_h2821e-master\output\bs21e\acore\standard-bs21e-1100e && C:\Users\Administrator\AppData\Local\Programs\Python\Python311\python.exe E:/bearpi-pico_h2821e-master/build/script/utils/create_hex.py application_rom.bin application_rom.hex"
+
+
+[6/16] cmd.exe /C "cd /D E:\bearpi-pico_h2821e-master\middleware\chips\bs21e\nv\nv_config\bs21e_nv_default && C:\Users\Administrator\AppData\Local\Programs\Python\Python311\python.exe E:/bearpi-pico_h2821e-master/build/script/nv/generate_utils.py NV include E:/bearpi-pico_h2821e-master/output/bs21e/acore/standard-bs21e-1100e/nv_config/etypes/acore.c && E:\bearpi-pico_h2821e-master\tools\bin\compiler\riscv\cc_riscv32_musl_b010\cc_riscv32_musl_fp_win\bin\riscv32-linux-musl-gcc.exe -o E:/bearpi-pico_h2821e-master/output/bs21e/acore/standard-bs21e-1100e/nv_config/etypes/acore.etypes -IE:/bearpi-pico_h2821e-master/include -IE:/bearpi-pico_h2821e-master/middleware/utils/common_headers/native -IE:/bearpi-pico_h2821e-master/middleware/chips/bs21e/nv/nv_config/bs21e_nv_default/include -DCONFIG_NV_SUPPORT_SINGLE_CORE_SYSTEM -E E:/bearpi-pico_h2821e-master/output/bs21e/acore/standard-bs21e-1100e/nv_config/etypes/acore.c"
+
+
+[7/16] update partition bin
+
+
+Build params success!
+[8/16] cmd.exe /C "cd /D E:\bearpi-pico_h2821e-master\output\bs21e\acore\standard-bs21e-1100e && C:\Users\Administrator\AppData\Local\Programs\Python\Python311\python.exe E:/bearpi-pico_h2821e-master/build/script/patch/patch_riscv.py application.bin application_rom.bin application.nm E:/bearpi-pico_h2821e-master/build/config/target_config/bs21e/patch_config acore standard-bs21e-1100e E:/bearpi-pico_h2821e-master/output/bs21e/acore/standard-bs21e-1100e True"
+
+
+Generating application.bin...
+[9/16] sign file:gen boot sign file
+
+
+[10/16] copy bin file
+
+
+[11/16] copy bin file
+
+
+[12/16] cmd.exe /C "cd /D E:\bearpi-pico_h2821e-master\output\bs21e\acore\standard-bs21e-1100e && E:\bearpi-pico_h2821e-master\tools\bin\compiler\riscv\cc_riscv32_musl_b010\cc_riscv32_musl_fp_win\bin\riscv32-linux-musl-objdump.exe -d -m riscv application.elf > application.asm"
+
+
+[13/16] update nv bin
+
+
+build nv bin success!!
+[14/16] cmd.exe /C "cd /D E:\bearpi-pico_h2821e-master\tools\bin\compiler\riscv\cc_riscv32_musl_b010\cc_riscv32_musl_fp_win\bin && E:\bearpi-pico_h2821e-master\tools\bin\compiler\riscv\cc_riscv32_musl_b010\cc_riscv32_musl_fp_win\bin\riscv32-linux-musl-objcopy.exe --enable_sec E:/bearpi-pico_h2821e-master/output/bs21e/acore/standard-bs21e-1100e/application_sign.bin"
+
+
+gen image succ.
+[15/16] cmd.exe /C "cd /D E:\bearpi-pico_h2821e-master\output\bs21e\acore\standard-bs21e-1100e && E:\bearpi-pico_h2821e-master\tools\bin\compiler\riscv\cc_riscv32_musl_b010\cc_riscv32_musl_fp_win\bin\riscv32-linux-musl-objdump.exe -x -S -l application.elf > application.lst"
+
+
+[16/16] cmd.exe /C "cd /D E:\bearpi-pico_h2821e-master\output\bs21e\acore\standard-bs21e-1100e && C:\Users\Administrator\AppData\Local\Programs\Python\Python311\python.exe E:/bearpi-pico_h2821e-master/build/script/utils/elftodu.py E:/bearpi-pico_h2821e-master application.elf E:/bearpi-pico_h2821e-master/tools/bin/compiler/riscv/cc_riscv32_musl_b010/cc_riscv32_musl_fp_win/bin/riscv32-linux-musl-nm.exe > application.du && C:\Users\Administrator\AppData\Local\Programs\Python\Python311\python.exe E:/bearpi-pico_h2821e-master/build/script/utils/mem_stats.py application.lst application.du E:/bearpi-pico_h2821e-master/output/bs21e/acore/standard-bs21e-1100e/linker.lds bs21e > application.mem && C:\Users\Administrator\AppData\Local\Programs\Python\Python311\python.exe E:/bearpi-pico_h2821e-master/build/script/utils/parse_map_size_info.py application.lst application.map"
+
+
+[1/3] CP HSO Cfg & HSO_DB Makedir
+
+
+[2/3] cmd.exe /C "cd /D E:\bearpi-pico_h2821e-master\output\bs21e\acore\standard-bs21e-1100e && C:\Users\Administrator\AppData\Local\Programs\Python\Python311\python.exe E:/bearpi-pico_h2821e-master/build/script/hdbxml/bt_status_to_hso_prim_xml.py E:/bearpi-pico_h2821e-master/ bs21e && C:\Users\Administrator\AppData\Local\Programs\Python\Python311\python.exe E:/bearpi-pico_h2821e-master/build/script/hdbxml/ota_msg_to_hso_prim_xml.py E:/bearpi-pico_h2821e-master/ bs21e"
+
+
+[3/3] Running utility command for HSO_DB
+
+
+merge_db_xml: mod_list =  ['acore', 'bt_status', 'ota_msg']
+
+
+�������ļ�: E:\bearpi-pico_h2821e-master\tools\bin\lzma_tool\lzma_tool.exe
+
+
+
+LZMA 22.00 (x86) : Igor Pavlov : Public domain : 2022-06-15
+
+Input size:  515040 (0 MiB)
+                                                                Output size: 323480 (0 MiB)
+
+
+type: 3
+cfg : E:\bearpi-pico_h2821e-master\output\bs21e\acore\standard-bs21e-1100e\temp_dir\fota_sign.cfg
+
+
+
+"E:\bearpi-pico_h2821e-master\tools\bin\sign_tool\sign_tool_pltuni.exe"
+"E:\bearpi-pico_h2821e-master\tools\bin\lzma_tool\lzma_tool.exe"
+input_dict: {'application': 'E:\\bearpi-pico_h2821e-master\\output\\bs21e\\acore\\standard-bs21e-1100e\\application_sign.bin'}
+original_dict: None
+root_path: E:\bearpi-pico_h2821e-master
+E:\bearpi-pico_h2821e-master\output\bs21e\acore\standard-bs21e-1100e\temp_dir\fota.cfg
+E:\bearpi-pico_h2821e-master\output\bs21e\acore\standard-bs21e-1100e\temp_dir
+old_image_len:  0 new_image_len:  515040 recovery image_len:  323483
+application : 323648 : addr_offset: 2096
+
+
+standard-bs21e-1100e
+
+
+['E:\\bearpi-pico_h2821e-master\\interim_binary\\bs21e\\bin\\boot_bin\\loaderboot_sign.bin', 'E:\\bearpi-pico_h2821e-master\\interim_binary\\bs21e\\bin\\partition\\standard-bs21e-1100e\\partition.bin', 'E:\\bearpi-pico_h2821e-master\\interim_binary\\bs21e\\bin\\boot_bin\\flashboot_sign_a.bin', 'E:\\bearpi-pico_h2821e-master\\interim_binary\\bs21e\\bin\\boot_bin\\flashboot_sign_b.bin', 'E:\\bearpi-pico_h2821e-master\\output\\bs21e\\acore\\standard-bs21e-1100e\\application_sign.bin', 'E:\\bearpi-pico_h2821e-master\\interim_binary\\bs21e\\bin\\nv\\standard-bs21e-1100e\\bs21e_all_nv.bin']
+[0, 2416967680, 2416971776, 2417012736, 2417053696, 2418008064]
+[0, 4096, 40960, 40960, 557056, 8192]
+[24000, 1024, 36256, 36256, 515040, 4096]
+[0, 1, 1, 1, 1, 1]
+['E:\\bearpi-pico_h2821e-master\\interim_binary\\bs21e\\bin\\boot_bin\\loaderboot_sign.bin', 'E:\\bearpi-pico_h2821e-master\\interim_binary\\bs21e\\bin\\partition\\standard-bs21e-1100e\\partition.bin', 'E:\\bearpi-pico_h2821e-master\\interim_binary\\bs21e\\bin\\boot_bin\\flashboot_sign_a.bin', 'E:\\bearpi-pico_h2821e-master\\interim_binary\\bs21e\\bin\\boot_bin\\flashboot_sign_b.bin', 'E:\\bearpi-pico_h2821e-master\\output\\bs21e\\acore\\standard-bs21e-1100e\\application_sign.bin', 'E:\\bearpi-pico_h2821e-master\\interim_binary\\bs21e\\bin\\nv\\standard-bs21e-1100e\\bs21e_all_nv.bin']
+[0, 2416967680, 2416971776, 2417012736, 2417053696, 2418008064]
+[0, 4096, 40960, 40960, 557056, 8192]
+[24000, 1024, 36256, 36256, 515040, 4096]
+[0, 1, 1, 1, 1, 1]
+['E:\\bearpi-pico_h2821e-master\\interim_binary\\bs21e\\bin\\boot_bin\\loaderboot_sign.bin', 'E:\\bearpi-pico_h2821e-master\\interim_binary\\bs21e\\bin\\boot_bin\\flashboot_sign_a.bin', 'E:\\bearpi-pico_h2821e-master\\interim_binary\\bs21e\\bin\\boot_bin\\flashboot_sign_b.bin']
+[0, 2416971776, 2417012736]
+[0, 40960, 40960]
+[24000, 36256, 36256]
+[0, 1, 1]
+['E:\\bearpi-pico_h2821e-master\\interim_binary\\bs21e\\bin\\boot_bin\\loaderboot_sign.bin', 'E:\\bearpi-pico_h2821e-master\\output\\bs21e\\acore\\standard-bs21e-1100e\\application_sign.bin']
+[0, 2417053696]
+[0, 557056]
+[24000, 515040]
+[0, 1]
+['E:\\bearpi-pico_h2821e-master\\interim_binary\\bs21e\\bin\\boot_bin\\loaderboot_sign.bin', 'E:\\bearpi-pico_h2821e-master\\interim_binary\\bs21e\\bin\\nv\\standard-bs21e-1100e\\bs21e_all_nv.bin']
+[0, 2418008064]
+[0, 8192]
+[24000, 4096]
+[0, 1]
+
+
+build reload E:\bearpi-pico_h2821e-master\build\config\target_config\bs21e\menuconfig\acore\standard_bs21e_1100e.config
+E:\bearpi-pico_h2821e-master\build\script\.\..\..\config.in
+e:\bearpi-pico_h2821e-master
+No change to configuration in 'E:\bearpi-pico_h2821e-master\build\script\.\..\..\build\config\target_config\bs21e\menuconfig\acore\standard_bs21e_1100e.config'
+E:\bearpi-pico_h2821e-master\build\script\.\..\..\config.in
+e:\bearpi-pico_h2821e-master
+No change to Kconfig header in 'E:\bearpi-pico_h2821e-master\output\bs21e\acore\standard-bs21e-1100e\mconfig.h'
+['C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python311\\python.exe', 'E:\\bearpi-pico_h2821e-master\\tools\\bin\\sign_tool\\cfbb_script\\key_version.py', 'insert_key_version', 'standard_bs21e_1100e', 'E:\\bearpi-pico_h2821e-master\\output\\bs21e\\acore\\standard-bs21e-1100e', 'E:\\bearpi-pico_h2821e-master\\build\\config\\target_config\\bs21e\\sign_config\\standard_bs21e_1100e.cfg']
+[]
+######### Build target:standard_bs21e_1100e success
+standard-bs21e-1100e takes 4.925487 s
+fota packet generating...
+['C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python311\\python.exe', 'E:\\bearpi-pico_h2821e-master\\build\\config\\target_config\\bs21e\\build_bs21e_update.py', 'standard-bs21e-1100e', 'application']
+fota packet success!
+['C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python311\\python.exe', 'E:\\bearpi-pico_h2821e-master\\tools\\bin\\sign_tool\\cfbb_script\\key_version.py', 'insert_key_version_fota', 'standard-bs21e-1100e', 'E:\\bearpi-pico_h2821e-master\\output\\bs21e\\acore\\standard-bs21e-1100e']
+packet ing...
+['C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python311\\python.exe', 'E:\\bearpi-pico_h2821e-master\\tools\\pkg\\packet.py', 'bs21e', 'standard-bs21e-1100e', '', 'bs21e-standard']
+packet success!
+
+
+INFO:root:++++++++++++++++++++++++start stackAnalyzer++++++++++++++++++++++++
+
+
+INFO:root:elf_path:./output/bs21e/acore/standard-bs21e-1100e/application.elf
+
+
+INFO:root:compiler_path:e:\Program Files\HiSpark Studio\tools\Windows\cc_riscv32_musl_fp_win\bin
+
+
+INFO:root:asm_path:./output/bs21e/acore/standard-bs21e-1100e/application.asm
+
+
+INFO:root:prefix:riscv32-linux-musl
+
+
+INFO:root:environment:windows
+
+
+INFO:root:stack_mode:2
+
+
+INFO:root:stack_rec_stats:1
+
+
+INFO:root:compiler prefix: riscv32-linux-musl
+
+
+INFO:root:++++++++++++++++++++++++end stackAnalyzer++++++++++++++++++++++++
+
+
+INFO:root:++++++++++++++++++++++++++++++start buildAnalyzer++++++++++++++++++++++++++++++
+
+
+INFO:root:elf_path:                               ./output/bs21e/acore/standard-bs21e-1100e/application.elf
+INFO:root:map_path:                               ./output/bs21e/acore/standard-bs21e-1100e/application.map
+
+
+INFO:root:compiler_path:                          e:\Program Files\HiSpark Studio\tools\Windows\cc_riscv32_musl_fp_win\bin
+INFO:root:build_config_path:                      None                                    
+
+
+INFO:root:prefix:                                 riscv32-linux-musl                      
+
+
+INFO:root:environment:                            windows                                 
+
+
+INFO:root:undef_addr_sections:                    ['.debug_info', '.debug_abbrev', '.debug_loc', '.debug_aranges', '.debug_ranges', '.debug_line', '.debug_str', '.comment', '.riscv.attributes', '.debug_frame']
+INFO:root:no_size_sections:                       ['.btc_romtext', '.bth_romtext', '.plt_romtext', '.plat_rom_bss', '.btc_rom_bss', '.usb_ramtext', '.initcall.init', '.heap']
+
+
+INFO:root:analysis sections:                      ['.text', '.data', '.bss', 'startup', '.version_str', '.stacks', '.patch_data', '.sysintcall.init', '.rom_ram_bss', '.rom_ram_text', '.rom_ram_data', '.plat_rom_data', '.bth_rom_data', '.btc_rom_data', '.bth_rom_bss', '.osal_xip', '.drv_xip', '.liteos_xip', '.plt_ramtext', '.btc_ramtext', '.preserve', '.cputrace_mem', 'PATCH_SYMBOL']
+
+
+INFO:root:--------------------Load Sections:--------------------
+INFO:root:section_name                            section_size                            
+
+
+INFO:root:startup                                 424                                     
+INFO:root:.version_str                            88                                      
+INFO:root:.patch_data                             1040                                    
+INFO:root:.sysintcall.init                        44                                      
+INFO:root:.rom_ram_text                           3120                                    
+
+
+INFO:root:.rom_ram_data                           176                                     
+INFO:root:.plat_rom_data                          48                                      
+
+
+INFO:root:.bth_rom_data                           72                                      
+INFO:root:.btc_rom_data                           792                                     
+
+
+INFO:root:.osal_xip                               684                                     
+INFO:root:.drv_xip                                864                                     
+INFO:root:.liteos_xip                             9160                                    
+
+
+INFO:root:.plt_ramtext                            27816                                   
+INFO:root:.btc_ramtext                            8120                                    
+
+
+INFO:root:.text                                   457832                                  
+INFO:root:.data                                   3616                                    
+
+
+INFO:root:total_size:                             513896                                  
+INFO:root:------------------------------------------------------
+
+
+INFO:root:++++++++++++++++++++++++++++++end buildAnalyzer++++++++++++++++++++++++++++++
+
+
